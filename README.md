@@ -8,7 +8,7 @@ Right now that's mostly addons for World of Warcraft: Forever, where I play a ma
 
 | Addon | What it does |
 | --- | --- |
-| **PlunderLog** | Shows who drops an item and where, then tracks your kills, luck and loot while you farm it. It started with one very stubborn Dark Whelpling. *Not public yet.* |
+| [**PlunderLog**](https://github.com/roman-kok/PlunderLog) | Shows who drops an item and where, then tracks your kills, luck and loot while you farm it. It started with one very stubborn Dark Whelpling. |
 | [**Nice Loot!**](https://github.com/roman-kok/NiceLoot) | A chime and a small popup when you loot something good or valuable. |
 | [**Blink Ready**](https://github.com/roman-kok/BlinkReady) | Counts down a mage's Blink and plays a sound when it's back. |
 | [**Pantry**](https://github.com/roman-kok/Pantry) | Looks in your bags and shows what you can cook if you only buy the vendor ingredients. |
